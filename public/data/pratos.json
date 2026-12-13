@@ -5,7 +5,7 @@
     "categoria": "Massas",
     "preco": 58,
     "descricao": "Spaghetti com gemas frescas, Pecorino Romano, pimenta-preta e guanciale crocante.",
-    "imagem": "/src/assets/carbonara.png"
+    "imagem": "/imagens/carbonara.png"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "categoria": "Massas",
     "preco": 52,
     "descricao": "Tonnarelli fresca, Pecorino Romano e pimenta-preta tostada.",
-    "imagem": "/src/assets/cacio.png"
+    "imagem": "/imagens/cacio.png"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "categoria": "Sobremesas",
     "preco": 28,
     "descricao": "Savoiardi, café espresso, mascarpone e cacau puro.",
-    "imagem": "/src/assets/tiramissu.png"
+    "imagem": "/imagens/tiramissu.png"
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "categoria": "Pratos Principais",
     "preco": 62,
     "descricao": "Camadas de massa artesanal, molho de tomate e queijo.",
-    "imagem": "/src/assets/lasanha_italiana.png"
+    "imagem": "/imagens/lasanha_italiana.png"
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "categoria": "Massas",
     "preco": 55,
     "descricao": "Massa fresca recheada, acompanhada de molho especial da casa.",
-    "imagem": "/src/assets/ravioli.png"
+    "imagem": "/imagens/ravioli.png"
   },
   {
     "id": 6,
@@ -45,6 +45,6 @@
     "categoria": "Sobremesas",
     "preco": 25,
     "descricao": "Sobremesa italiana cremosa com calda de frutas.",
-    "imagem": "/src/assets/panna cotta.png"
+    "imagem": "/imagens/panna cotta.png"
   }
 ]
