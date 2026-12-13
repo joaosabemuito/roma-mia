@@ -12,8 +12,9 @@ import CardapioCompleto from './pages/CardapioCompleto';
 
 const App = () => {
   // Lista de pratos enviada via PROPS para o componente Cardapio (páginas 20-22 da apostila)
-    if (window.location.pathname === '/cardapio') {
-    return <CardapioCompleto />;
+  if (window.location.pathname.replace(/\/$/, '') === '/cardapio') {
+  return <CardapioCompleto />;
+}
   }
   const pratosPrincipais = [
     {
