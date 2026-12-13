@@ -1,7 +1,7 @@
 ﻿{
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/cardapio",
       "destination": "/index.html"
     }
   ]
