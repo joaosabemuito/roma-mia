@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nome": "Spaghetti Carbonara",
+    "categoria": "Massas",
+    "preco": 58,
+    "descricao": "Spaghetti com gemas frescas, Pecorino Romano, pimenta-preta e guanciale crocante.",
+    "imagem": "/src/assets/carbonara.png"
+  },
+  {
+    "id": 2,
+    "nome": "Cacio e Pepe",
+    "categoria": "Massas",
+    "preco": 52,
+    "descricao": "Tonnarelli fresca, Pecorino Romano e pimenta-preta tostada.",
+    "imagem": "/src/assets/cacio.png"
+  },
+  {
+    "id": 3,
+    "nome": "Tiramisù Tradicional",
+    "categoria": "Sobremesas",
+    "preco": 28,
+    "descricao": "Savoiardi, café espresso, mascarpone e cacau puro.",
+    "imagem": "/src/assets/tiramissu.png"
+  },
+  {
+    "id": 4,
+    "nome": "Lasagna Italiana",
+    "categoria": "Pratos Principais",
+    "preco": 62,
+    "descricao": "Camadas de massa artesanal, molho de tomate e queijo.",
+    "imagem": "/src/assets/lasanha_italiana.png"
+  },
+  {
+    "id": 5,
+    "nome": "Ravioli",
+    "categoria": "Massas",
+    "preco": 55,
+    "descricao": "Massa fresca recheada, acompanhada de molho especial da casa.",
+    "imagem": "/src/assets/ravioli.png"
+  },
+  {
+    "id": 6,
+    "nome": "Panna Cotta",
+    "categoria": "Sobremesas",
+    "preco": 25,
+    "descricao": "Sobremesa italiana cremosa com calda de frutas.",
+    "imagem": "/src/assets/panna cotta.png"
+  }
+]
